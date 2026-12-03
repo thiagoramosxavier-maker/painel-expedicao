@@ -1,34 +1,38 @@
 # Evolução do processo — antes e depois
-
+ 
 > Dados fictícios e nomes anonimizados.
-
-## Antes: tabela em planilha, enviada por print
+ 
+## Antes: Excel com uma aba por dia, enviado por print
 ![Antes](antes.png)
-
-- Preenchimento e cálculo de percentuais manuais
-- Só mostra o dia, sem histórico nem tendência
-- Sem comparação com a média do mês
-- Enviada por print, com risco de erro e retrabalho
-
+ 
+- Linhas por transportadora digitadas à mão; só o total usava fórmulas do Excel
+- Uma aba por dia: duplicar a aba, trocar o dia e preencher
+- Só o dia, sem visão do mês, sem média e sem destaque de alertas
+- Enviado como print no Teams ao gestor e ao time
+ 
 ## Depois: painel com histórico e alertas
 ![Depois](depois.png)
-
+ 
 - KPIs do dia, quebra por transportadora e alertas de D-2/D-3
 - Comparação automática com a média do mês (dias acima/abaixo)
-- Gráficos de tendência e histórico do mês guardado
+- Gráficos de tendência e histórico do mês num só lugar
 - Um arquivo que roda no navegador, sem instalação
-
+- O envio continuou sendo um print no Teams, agora com mais informação
+ 
 ## Linha do tempo
 | Etapa | O que mudou | Ganho |
 |---|---|---|
-| 1. Planilha + print | Tabela manual enviada ao gestor | Ponto de partida |
-| 2. Dashboard HTML | KPIs, gráficos e histórico mensal | Visão de tendência, menos erro |
-| 3. Arquivos mensais zerados | Um painel por mês, com persistência local | Histórico organizado |
-| 4. Próximo | Power BI com refresh agendado + e-mail via Power Automate | Zero digitação, envio automático |
-
-## Métricas para registrar (preencha com os números reais, internamente)
+| 1. Excel e print | Uma aba por dia, total em fórmula, print no Teams | Ponto de partida |
+| 2. Painel em HTML | KPIs, gráficos e histórico mensal | Visão de tendência e alertas |
+| 3. Arquivos mensais | Um painel por mês, com dados salvos | Histórico organizado |
+ 
+## Resultado
 | Indicador | Antes | Depois |
 |---|---|---|
-| Tempo para montar o relatório diário | __ min | __ min |
-| Visão de histórico | Nenhuma | Mês completo |
-| Erros de cálculo | Manual | Automático |
+| Tempo para montar o relatório do dia | ≈6 min | ≈6 min |
+| Histórico | Uma aba por dia | Mês completo num só lugar |
+| Cálculos automáticos | Só o total | Total, média do mês e alertas |
+| Envio | Print no Teams | Print no Teams |
+ 
+O ganho foi de visibilidade, não de tempo.
+ 
